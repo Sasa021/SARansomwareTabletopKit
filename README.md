@@ -8,7 +8,7 @@ This kit is a portfolio project by Mosa Mofokeng (GitHub [Sasa021](https://githu
 
 ## What this proves
 
-A completed run of this kit shows that you can:
+A completed run of this kit shows that I can:
 
 - Design and facilitate a ransomware tabletop from first detection through extortion and recovery.
 - Describe what defenders see, and map those observations to MITRE ATT&CK technique names, without turning the room into an attack tutorial.
@@ -62,7 +62,7 @@ Step by step:
 6. Close with what the room decided, what it left open, and a check that nobody is leaving worried about a real incident at work or at home.
 7. Within a day, draft [templates/after-action-report.md](templates/after-action-report.md) from the scribe log. Then fill **Results and lessons learned** below with what actually happened. Photographs or notes of the sitting go through [docs/screenshot-checklist.md](docs/screenshot-checklist.md) and [evidence/README.md](evidence/README.md).
 
-There is no scoring sheet and no model answer pack. A confident wrong decision, recorded with the reason, teaches more than a scripted "correct" call.
+There is no scoring sheet and no model answer pack. A confident wrong decision, recorded with the reason, teaches more than a scripted "correct" call in most instances.
 
 ## Repo structure
 
