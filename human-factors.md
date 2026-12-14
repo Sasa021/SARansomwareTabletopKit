@@ -2,7 +2,7 @@
 
 Exercise Wharf Lantern is a decisions exercise under a clock. The technical facts are thin on purpose. What usually decides the hour is attention, status, and whether people can say "I do not know" without being punished for it.
 
-This note is a working brief, not a research paper. It does not report findings from a sitting, because the sitting has not been written up here. Mosa Mofokeng's background is in Industrial and Organisational Psychology, and this is the part of the kit that background is meant to strengthen. Extend it in your own words after you have facilitated. Do not add percentages, "studies show" lines, or participant quotes you do not have.
+This note is a working brief, not a research paper. It does not report findings from a sitting, because the sitting has not been written up here. Mosa Mofokeng studies Sociology and Political Studies at the University of the Western Cape, and this note draws on that social science background. Extend it in your own words after you have facilitated. Do not add percentages, "studies show" lines, or participant quotes you do not have.
 
 The public relations half of the same idea lives in [comms/crisis-communications-plan.md](comms/crisis-communications-plan.md). A frightened room writes frightened notices. A room that cannot disagree with the most senior person writes the sentence that person said first.
 

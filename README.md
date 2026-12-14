@@ -2,7 +2,7 @@
 
 A facilitated tabletop exercise for a ransomware incident at a fictional Cape Town financial services firm. You can run it in one sitting of 2 to 3 hours. No software, lab, or virtual machine is required.
 
-This kit is a portfolio project by Mosa Mofokeng (GitHub [Sasa021](https://github.com/Sasa021)). The scenario, roles, injects, question sets, notification checklist, and communication templates are here so she can facilitate the exercise herself. The results are not. Outcomes, participant comments, and lessons learned stay blank until she runs the room and writes them in her own words.
+This kit is a portfolio project by Mosa Mofokeng (GitHub [Sasa021](https://github.com/Sasa021)). The scenario, roles, injects, question sets, notification checklist, and communication templates are here so he can facilitate the exercise himself. The results are not. Outcomes, participant comments, and lessons learned stay blank until he runs the room and writes them in his own words.
 
 **This kit is not legal advice.** Notification duties change when a commencement date is proclaimed, when a Minister prescribes a form, or when a regulator issues a new notice. Read the source, then check it with legal counsel before you rely on it in a real incident. Sources are cited in [regulatory/breach-notification-guide.md](regulatory/breach-notification-guide.md).
 
@@ -57,7 +57,7 @@ Step by step:
 1. Read [facilitator-guide.md](facilitator-guide.md) the day before.
 2. Ask people to read [participant-handbook.md](participant-handbook.md) and [scenario/company-brief.md](scenario/company-brief.md). Ask them not to open the inject files.
 3. Assign an incident lead, a scribe, a communications lead, a technical lead, and a person who holds the Information Officer role. The remaining people play client services, compliance, and the managed service provider.
-4. Start the timer. Read each inject aloud from `scenario/inject-01` through `scenario/inject-08`. Pause for the questions in [decision-points.md](decision-points.md).
+4. Start the timer. Read each inject aloud, in order, from [scenario/inject-01-detection.md](scenario/inject-01-detection.md) through [scenario/inject-08-close.md](scenario/inject-08-close.md). Pause for the questions in [decision-points.md](decision-points.md).
 5. The scribe uses [templates/scribe-log.md](templates/scribe-log.md). Decisions, owners, and open questions go in the log. Speeches do not need to be verbatim.
 6. Close with what the room decided, what it left open, and a check that nobody is leaving worried about a real incident at work or at home.
 7. Within a day, draft [templates/after-action-report.md](templates/after-action-report.md) from the scribe log. Then fill **Results and lessons learned** below with what actually happened. Photographs or notes of the sitting go through [docs/screenshot-checklist.md](docs/screenshot-checklist.md) and [evidence/README.md](evidence/README.md).
@@ -126,14 +126,14 @@ Participant comments, if people agreed they could be quoted:
 
 ## About me
 
-Rewrite this section in your own words before you treat the repository as finished portfolio work.
+I am Mosa Mofokeng, a Cyber Security Analyst based in Cape Town, South Africa. I hold the ISC2 Certified in Cybersecurity (CC) and passed the Microsoft SC-200 Security Operations Analyst Associate exam, and I am studying towards CompTIA Security+. I am doing a BA at the University of the Western Cape, majoring in Sociology and Political Studies, and I am Head of Public Relations at The Gentleman's Project.
+
+I built this kit to practise running a ransomware incident from the defender's side of the table: keeping decisions, owners, and open questions on the record, keeping South African notification duties separate, and keeping every message to staff and clients inside what the room actually knows.
 
 - Name: Mosa Mofokeng
 - GitHub: [github.com/Sasa021](https://github.com/Sasa021)
-- LinkedIn: replace this with your profile URL, [LinkedIn](https://www.linkedin.com/)
+- LinkedIn: [linkedin.com/in/mosa-m-159919264](https://www.linkedin.com/in/mosa-m-159919264)
 - Base: Cape Town, South Africa
-
-Starter facts to confirm or rewrite: junior Cyber Security Analyst, ISC2 Certified in Cybersecurity (CC), Microsoft Security Operations Analyst (SC-200), academic background in Industrial and Organisational Psychology, Head of Public Relations at a student organisation, and scribe at an ITWeb ransomware workshop. Say what you did in the room when you ran this exercise, and what that sitting showed you. Leave the results section for the sitting itself.
 
 ## Licence
 
