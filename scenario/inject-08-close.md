@@ -28,4 +28,4 @@ Dr September wants a five-line brief she can read to the board this afternoon. S
 
 ## Close the exercise
 
-Stop the scenario clock. Thank the scribe. Read back the decisions. Ask the check in the facilitator guide: is anyone carrying a worry about a real incident. Then fill the hot wash prompts in [inject section of the facilitator guide](../facilitator-guide.md). Leave [the results section of the README](../README.md) for what this room actually did.
+Stop the scenario clock. Thank the scribe. Read back the decisions. Ask the check in the facilitator guide: is anyone carrying a worry about a real incident. Then fill the hot wash prompts in the [Inject 8 and the hot wash](../facilitator-guide.md#inject-8-and-the-hot-wash) section of the facilitator guide. Leave [the results section of the README](../README.md) for what this room actually did.
