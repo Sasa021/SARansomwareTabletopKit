@@ -126,7 +126,7 @@ Participant comments, if people agreed they could be quoted:
 
 ## About me
 
-I am Mosa Mofokeng, a Cyber Security Analyst based in Cape Town, South Africa. I hold the ISC2 certified in cybersecurity and passed the Microsoft NEMISA / Microsoft SC-200 Security Operations Analyst Associate exam, and I am constantly in pursuit of skills, knowledge, and opportunities.
+I am Mosa Mofokeng, a Cyber Security Analyst based in Cape Town, South Africa. I hold the ISC2 Certified in Cybersecurity (CC) certification and a NEMISA Certificate of Completion for the Microsoft SC-200 Security Operations Analyst Associate course, and I am constantly in pursuit of skills, knowledge, and opportunities.
 
 I built this kit to practise running a ransomware incident from the defender's side of the table: keeping decisions, owners, and open questions on the record, keeping South African notification duties separate, and keeping every message to staff and clients inside what the room actually knows.
 
